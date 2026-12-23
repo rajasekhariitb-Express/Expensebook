@@ -1,0 +1,2 @@
+{"name":"Expense Book","short_name":"Expenses","start_url":"./","scope":"./","display":"standalone","background_color":"#0a2540","theme_color":"#0a2540",
+"icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
